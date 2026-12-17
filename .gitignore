@@ -1,0 +1,3 @@
+# Real, large build-time assets provisioned locally, never committed --
+# see README.md's "Building one" section for what goes here and why.
+build-assets/
